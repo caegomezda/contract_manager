@@ -29,6 +29,16 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        
+        <!-- ===================================================================== -->
+        <!-- ADVERTENCIA: SECCIÓN MODIFICADA PARA FORZAR SKIA Y EVITAR IMPELLER    -->
+        <!-- Se añadió la propiedad 'RenderEngine' con valor 'skia' para omitir   -->
+        <!-- la compilación de shaders por restricciones del sistema de archivos.  -->
+        <!-- ===================================================================== -->
+        <meta-data
+            android:name="io.flutter.embedding.android.RenderEngine"
+            android:value="skia" />
+
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data
